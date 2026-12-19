@@ -8,7 +8,7 @@ The personal portfolio website of Arpit Sachdeva, hosted at https://arpitsachdev
 ## Who Arpit Sachdeva Is
 - 3rd-year B.E. Computer Science and Engineering student specializing in Artificial Intelligence & Machine Learning at Chandigarh University (Class of 2028).
 - Full-stack developer building web applications and real-time systems using React, Node.js, Express, Socket.io, Python, and FastAPI.
-- Machine Learning Intern at Auspify Technologies (Remote, Oct 2026 – Present).
+- Machine Learning Intern at Auspify Technologies (Remote, Oct 2026 – Nov 2026, Completed).
 - Patent Applicant with the Indian Patent Office (App No. 202511113771, filed November 2025) for an IoT-based automated water overflow controller ("HYDRO GUARD").
 - Competitive Programmer with 162+ LeetCode problems solved (including 25 Hard and 77 Medium) and 100 Days Badge (2026).
 - Location: Chandigarh, India.

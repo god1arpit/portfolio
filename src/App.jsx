@@ -803,7 +803,7 @@ export default function App() {
               )}
             </button>
 
-            <div className="flex items-center gap-3"><Briefcase size={16} className="text-amber-400 shrink-0" /> ML Intern @ Auspify</div>
+            <div className="flex items-center gap-3"><Briefcase size={16} className="text-amber-400 shrink-0" /> ML Intern @ Auspify (Oct – Nov 2026)</div>
             <div className="flex items-center gap-3"><GraduationCap size={16} className="text-amber-400 shrink-0" /> B.E. CSE (AI &amp; ML)</div>
             <a
               href="https://leetcode.com/u/god_arpit/"
@@ -942,13 +942,18 @@ export default function App() {
       {/* EXPERIENCE */}
       <Section id="experience" eyebrow="04 · Experience" title="Where I've worked">
         <motion.div {...fadeUp(0.1)} className="p-8 rounded-3xl bg-[#0f0f14]/75 border border-white/[0.08] backdrop-blur-md hover:border-amber-500/30 transition-all duration-300 shadow-[0_8px_30px_rgba(0,0,0,0.3)]">
-          <div className="flex items-center gap-3 mb-2">
-            <Briefcase className="text-amber-400" size={20} />
-            <h3 className="text-xl font-bold text-stone-100">Machine Learning Intern</h3>
+          <div className="flex items-center justify-between flex-wrap gap-3 mb-2">
+            <div className="flex items-center gap-3">
+              <Briefcase className="text-amber-400" size={20} />
+              <h3 className="text-xl font-bold text-stone-100">Machine Learning Intern</h3>
+            </div>
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium text-emerald-300 bg-emerald-500/[0.1] border border-emerald-400/30">
+              <CheckCircle2 size={13} /> Completed
+            </span>
           </div>
-          <p className="text-amber-200/90 font-medium">Auspify Technologies · Remote · Oct 2026 – Present</p>
+          <p className="text-amber-200/90 font-medium">Auspify Technologies · Remote · Oct 2026 – Nov 2026</p>
           <ul className="mt-4 space-y-2 text-stone-300 list-disc list-inside text-sm leading-relaxed">
-            <li>Task-based ML internship (any 4 of 6 tasks for completion certificate); first task completed and tested.</li>
+            <li>Completed task-based ML internship (any 4 of 6 tasks required for completion certificate).</li>
             <li>Built a content-based Netflix recommender (TF-IDF + cosine similarity, 8,790 titles); 93% of recommendations share a genre with the query title.</li>
           </ul>
         </motion.div>
