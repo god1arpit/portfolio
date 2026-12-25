@@ -9,6 +9,7 @@ import MagicCursor from './MagicCursor'
 import Tiles from './Tiles'
 import PhotoScrollSlide from './PhotoScrollSlide'
 import TechText from './TechText'
+import Mascot from './Mascot'
 import { CONFIG } from './config'
 import './index.css'
 
@@ -1082,6 +1083,9 @@ export default function App() {
       <footer className="relative z-10 py-10 text-center text-stone-500 text-sm">
         © {CURRENT_YEAR} Arpit Sachdeva · Built with React, Vite &amp; Tailwind
       </footer>
+
+      {/* Interactive Scroll-Reactive Floating Mascot */}
+      <Mascot />
     </div>
   )
 }
