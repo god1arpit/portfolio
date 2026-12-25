@@ -641,6 +641,7 @@ export default function App() {
         </motion.div>
         <motion.div
           {...fadeUp(0.2)}
+          data-mascot-target="hero-techtext"
           className="w-full max-w-5xl pointer-events-auto -my-4 md:-my-6"
           style={{ width: '100%', height: 'min(420px, 42vh)', position: 'relative' }}
         >
@@ -789,6 +790,7 @@ export default function App() {
 
             <button
               type="button"
+              data-mascot-target="about-reveal"
               onClick={() => setShowContactDetails((prev) => !prev)}
               className="py-1.5 px-3 rounded-xl text-xs font-semibold flex items-center justify-center gap-2 bg-amber-400/[0.07] hover:bg-amber-400/[0.15] border border-amber-400/25 text-amber-200 transition-all cursor-pointer"
               title={showContactDetails ? "Hide contact information" : "Reveal full contact information"}
@@ -850,7 +852,7 @@ export default function App() {
       {/* PROJECTS WITH CATEGORY TABS & ACTION BUTTONS */}
       <Section id="projects" eyebrow="03 · Projects" title="Things I've built">
         {/* Category Filter Tabs */}
-        <div className="flex items-center gap-2 mb-8 flex-wrap">
+        <div data-mascot-target="projects-filters" className="inline-flex items-center gap-2 mb-8 flex-wrap">
           {projectCategories.map((cat) => (
             <button
               key={cat}
@@ -942,7 +944,7 @@ export default function App() {
 
       {/* EXPERIENCE */}
       <Section id="experience" eyebrow="04 · Experience" title="Where I've worked">
-        <motion.div {...fadeUp(0.1)} className="p-8 rounded-3xl bg-[#0f0f14]/75 border border-white/[0.08] backdrop-blur-md hover:border-amber-500/30 transition-all duration-300 shadow-[0_8px_30px_rgba(0,0,0,0.3)]">
+        <motion.div {...fadeUp(0.1)} data-mascot-target="experience-card" className="p-8 rounded-3xl bg-[#0f0f14]/75 border border-white/[0.08] backdrop-blur-md hover:border-amber-500/30 transition-all duration-300 shadow-[0_8px_30px_rgba(0,0,0,0.3)]">
           <div className="flex items-center justify-between flex-wrap gap-3 mb-2">
             <div className="flex items-center gap-3">
               <Briefcase className="text-amber-400" size={20} />
@@ -1069,6 +1071,7 @@ export default function App() {
               download="Arpit_Sachdeva_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
+              data-mascot-target="contact-resume"
               whileHover={{ scale: 1.05, y: -2 }}
               whileTap={{ scale: 0.95 }}
               className="h-13 md:h-14 px-5 md:px-6 rounded-full border border-amber-400/40 bg-gradient-to-r from-amber-500/15 via-amber-400/20 to-amber-500/15 hover:border-amber-300 hover:from-amber-400/25 hover:to-amber-300/25 text-amber-200 font-medium text-xs md:text-sm tracking-wider uppercase flex items-center gap-2.5 transition-all duration-300 shadow-[0_6px_20px_rgba(223,172,67,0.18)] hover:shadow-[0_0_28px_rgba(223,172,67,0.4)]"
